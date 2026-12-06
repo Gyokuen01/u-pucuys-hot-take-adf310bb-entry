@@ -1,8 +1,8 @@
 # Hot Take
 
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/release/python-3130/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-orange.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Gyokuen01/u-pucuys-hot-take-adf310bb-entry/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Gyokuen01/u-pucuys-hot-take-adf310bb-entry/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
 
 One line, 1 to 199 characters: the most controversial but true take on
 AI coding agents, stated as a single sentence with no hedging.
